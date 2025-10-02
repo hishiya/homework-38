@@ -1,12 +1,35 @@
-# React + Vite
+# React Click Me Button 🖱️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Це простий навчальний проект, створений на React. Головна мета — продемонструвати обробку подій та використання стану в функціональному компоненті. Додаток містить одну кнопку, при натисканні на яку з'являється спливаюче вікно (`alert`) з повідомленням "button is clicked".
 
-Currently, two official plugins are available:
+## ✨ Демо-версія
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Ви можете переглянути живу демо-версію проекту за цим посиланням:
 
-## Expanding the ESLint configuration
+➡️ **[Переглянути Демо](https://homework-38-fztzd6s3v-danylos-projects-91714b8a.vercel.app/)** ⬅️
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Встановлення та запуск
+
+Щоб запустити цей проект локально, виконайте наступні кроки:
+
+1.  **Клонуйте репозиторій:**
+    git clone https://github.com/hishiya/homework-38.git
+
+2.  **Перейдіть у папку проекту:**
+    cd your-repository-name
+    
+
+3.  **Встановіть залежності:**
+    npm install
+
+4.  **Запустіть проект:**
+    npm run dev
+
+Після цього відкрийте браузер і перейдіть за адресою [http://localhost:3000], щоб побачити додаток.
+
+## 🛠️ Використані технології
+
+* [React](https://reactjs.org/)
+* (Vite)
+* JavaScript (ES6+)
+* HTML5 & CSS3
